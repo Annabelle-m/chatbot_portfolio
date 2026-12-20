@@ -179,3 +179,14 @@ img.amw-avatar { border-radius: 50%; object-fit: cover; background: #0c0d11; }
   font-weight: 600; text-decoration: none;
 }
 .amw-note-link:hover { filter: brightness(1.1); }
+
+/* Bouton "Menu" : ramène les boutons rapides */
+.amw-menu {
+  margin-left: auto;
+  padding: 5px 12px;
+  border: 1px solid var(--amw-line); border-radius: 999px;
+  background: transparent; color: #cfd0d6;
+  font: 500 13px system-ui, sans-serif;
+  cursor: pointer;
+}
+.amw-menu:hover { border-color: var(--amw-gold); color: var(--amw-gold); }

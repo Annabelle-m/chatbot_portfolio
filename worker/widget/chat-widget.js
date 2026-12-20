@@ -100,6 +100,10 @@
   status.appendChild(el("span", "amw-dot"));
   status.appendChild(el("span", "", "En ligne"));
   footer.appendChild(form);
+  var menuBtn = el("button", "amw-menu", "☰ Menu");
+  menuBtn.type = "button";
+  menuBtn.setAttribute("aria-label", "Revenir au menu des boutons");
+  status.appendChild(menuBtn);
   footer.appendChild(status);
 
   win.appendChild(header);
@@ -181,9 +185,7 @@
   addMessage("Bonjour 👋\nJe suis Maia, l'assistante IA d'Annabelle. Je suis votre guide sur son portfolio.\n\nQue souhaitez-vous découvrir ?", "bot");
 
   // ---------- Boutons rapides ----------
-  var quick = el("div", "amw-quick");
-
-  function addPill(icon, label, onClick, href) {
+  function addPill(quick, icon, label, onClick, href) {
     var pill = href ? el("a", "amw-pill") : el("button", "amw-pill");
     if (href) {
       pill.href = href;
@@ -198,11 +200,26 @@
     quick.appendChild(pill);
   }
 
-  addPill(ICONS.projects, "Mes projets", null, GITHUB_URL);
-  addPill(ICONS.person, "Mon parcours", function () { ask("Quel est le parcours d'Annabelle ?"); });
-  addPill(ICONS.file, "Télécharger mon CV", function () { ask("Pouvez-vous m'envoyer le CV d'Annabelle ?"); });
-  addPill(ICONS.chat, "Poser une question", function () { input.focus(); });
-  body.appendChild(quick);
+  // Construit un bloc de boutons tout neuf (on peut en afficher plusieurs fois)
+  function buildQuick() {
+    var quick = el("div", "amw-quick");
+    addPill(quick, ICONS.projects, "Mes projets", null, GITHUB_URL);
+    addPill(quick, ICONS.person, "Mon parcours", function () { ask("Quel est le parcours d'Annabelle ?"); });
+    addPill(quick, ICONS.file, "Télécharger mon CV", function () { ask("Pouvez-vous m'envoyer le CV d'Annabelle ?"); });
+    addPill(quick, ICONS.chat, "Poser une question", function () { input.focus(); });
+    return quick;
+  }
+  body.appendChild(buildQuick());
+
+  // Retour au menu : on réaffiche les boutons à la suite de la conversation
+  function showMenu() {
+    if (busy) return;
+    var old = body.querySelectorAll(".amw-quick");
+    for (var i = 0; i < old.length; i++) old[i].remove(); // un seul bloc de boutons à la fois
+    addMessage("Que souhaitez-vous découvrir ?", "bot");
+    body.appendChild(buildQuick());
+    scrollDown();
+  }
 
   // ---------- Envoi d'une question au Worker ----------
   var busy = false;
@@ -211,7 +228,9 @@
     question = question.trim();
     if (!question || busy) return;
 
-    quick.remove(); // les boutons rapides disparaissent après la première question
+    // les boutons rapides disparaissent dès qu'on pose une question (le bouton « Menu » les ramène)
+    var old = body.querySelectorAll(".amw-quick");
+    for (var i = 0; i < old.length; i++) old[i].remove();
     addMessage(question, "user");
 
     // Si la question parle du CV, Maia joint directement le fichier (sans appeler le Worker)
@@ -261,6 +280,16 @@
     input.value = "";
     ask(question);
   });
+
+  menuBtn.addEventListener("click", showMenu);
+
+  // ---------- Cohabitation avec le portfolio ----------
+  // Les touches tapées dans le chat ne doivent pas piloter le scooter ou la page
+  ["keydown", "keyup", "keypress"].forEach(function (type) {
+    root.addEventListener(type, function (event) { event.stopPropagation(); });
+  });
+  // Lenis (défilement doux du portfolio) ne doit pas bloquer le défilement des messages
+  root.setAttribute("data-lenis-prevent", "");
 
   // ---------- Ouvrir / réduire / fermer ----------
   launcher.addEventListener("click", function () {
