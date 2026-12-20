@@ -57,7 +57,7 @@
   {
     "id": "recherche-alternance",
     "title": "Mon projet d'alternance M1 et M2",
-    "text": "Je recherche une alternance pour un Mastère Développement Full Stack et IA Native, en M1 puis M2. L'alternance commencerait en septembre 2027 pour 24 mois, au rythme de 3 semaines en entreprise et 1 semaine en école. Je cherche dans la région de Bordeaux, en télétravail ou en présentiel. J'ai le permis B."
+    "text": "Je recherche une alternance dans le cadre de la poursuite de mes études, en Mastère Développement Full Stack et IA Native (M1 puis M2). L'alternance commencerait en octobre 2027 pour 24 mois, au rythme de 3 semaines en entreprise et 1 semaine en école. Je cherche dans la région de Bordeaux, en télétravail ou en présentiel. J'ai le permis B."
   },
   {
     "id": "competences-langages",
@@ -76,7 +76,7 @@
   },
   {
     "id": "atouts",
-    "title": "Mes atouts",
+    "title": "Mes atouts : description d'Annabelle",
     "text": "Mes principaux atouts sont la résolution de problèmes et l'esprit analytique, la gestion du temps et l'organisation, la capacité d'auto-apprentissage et la curiosité, ainsi que le sens de l'écoute, l'esprit d'équipe et l'adaptation."
   },
   {
@@ -136,8 +136,8 @@
   },
   {
     "id": "sport-voyages",
-    "title": "Sport et voyages",
-    "text": "Je pratique la gymnastique depuis 12 ans, dont 5 ans en sport-études. J'ai aussi fait du volley pendant 18 ans, dont 6 ans au niveau national. J'ai passé un an en Australie avec un visa vacances-travail (PVT)."
+    "title": "Mes centres d'intérêt",
+    "text": "Mes centres d'intérêt sont le sport et les voyages. Sports : gymnastique (12 ans, dont 5 ans en sport-études) et volley (18 ans, dont 6 ans au niveau national). Voyages : 1 an en Australie avec un visa vacances-travail (PVT)."
   },
   {
     "id": "contact",
