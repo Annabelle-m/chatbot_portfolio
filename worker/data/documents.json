@@ -1,0 +1,147 @@
+[
+  {
+    "id": "presentation",
+    "title": "Qui je suis",
+    "text": "Je m'appelle Annabelle Megy. Je suis développeuse full-stack en alternance. Je me reconvertis dans le développement informatique après 15 ans d'expérience dans le tourisme. Je suis titulaire d'un titre professionnel Développeur Web et Web Mobile (niveau Bac+2) et je prépare actuellement un Bachelor (Bac+3)."
+  },
+  {
+    "id": "experience-tourisme",
+    "title": "Mon expérience dans le tourisme",
+    "text": "J'ai travaillé 15 ans dans le tourisme, de 2010 à 2025. J'ai été chargée clientèle, agente de voyages, puis billettiste affaires. Ces postes m'ont appris la rigueur, l'autonomie, l'esprit d'équipe et la résolution de problèmes."
+  },
+  {
+    "id": "experience-havas",
+    "title": "Billettiste affaires chez Havas Voyages",
+    "text": "J'ai été billettiste affaires chez Havas Voyages à Mérignac, de novembre 2021 à mars 2025. J'y analysais et traitais des demandes complexes en cherchant des solutions adaptées. J'ai aussi formé des collaborateurs aux outils métiers."
+  },
+  {
+    "id": "experience-cms-vacances",
+    "title": "Billettiste affaires chez CMS Vacances",
+    "text": "J'ai été billettiste affaires chez CMS Vacances à Bordeaux, d'octobre 2018 à novembre 2021. J'y utilisais des outils techniques comme les GDS, les systèmes de réservation du voyage, et je résolvais des problèmes. J'y ai aussi conçu un système de suivi des remboursements."
+  },
+  {
+    "id": "experience-agr-evasions",
+    "title": "Agente de voyages chez AGR Evasions",
+    "text": "J'ai été agente de voyages chez AGR Evasions à Langon, d'octobre 2013 à décembre 2015. J'y gérais mon activité de façon autonome. Je priorisais mes tâches et je respectais les délais des projets en fonction des besoins des clients."
+  },
+  {
+    "id": "experience-telligo",
+    "title": "Chargée clientèle chez Telligo Cousins",
+    "text": "J'ai été chargée clientèle chez Telligo Cousins à Bagneux, de janvier 2010 à août 2012. J'y résolvais des problèmes et je coordonnais des prestations multiples."
+  },
+  {
+    "id": "outil-remboursements",
+    "title": "L'outil de suivi des remboursements",
+    "text": "Quand j'étais billettiste affaires chez CMS Vacances, j'ai conçu un système de suivi des remboursements. Il a fait gagner à l'entreprise environ 35 000 euros par an."
+  },
+  {
+    "id": "reconversion",
+    "title": "Ma reconversion",
+    "text": "Après 15 ans dans le voyage, je me suis reconvertie dans le développement informatique. J'ai passé le titre professionnel Développeur Web et Web Mobile à La Piscine Bordeaux, de juin 2025 à février 2026. Mes qualités d'écoute, d'organisation et de résolution de problèmes, acquises dans le tourisme, me servent aujourd'hui dans les projets de développement."
+  },
+  {
+    "id": "formation-bachelor",
+    "title": "Ma formation actuelle",
+    "text": "Depuis septembre 2026, je prépare un Bachelor Développeur Informatique à Sup de Vinci Bordeaux. J'y étudie plusieurs langages : Java, C#, Python, PHP et JavaScript. Je travaille aussi sur le développement web et mobile (HTML5, CSS, Node.js, Angular, Swift, Kotlin, Unity), sur les bases de données MongoDB, et sur des outils comme Git, GitHub, GitLab, Docker et les méthodes Agile et Scrum."
+  },
+  {
+    "id": "formations-anterieures",
+    "title": "Mes diplômes et formations précédents",
+    "text": "J'ai passé un titre professionnel Conseiller Séjours et Voyages à l'AFPA de Bayonne, de septembre 2012 à avril 2013. J'ai aussi obtenu un baccalauréat scientifique, option Sciences de la Vie et de la Terre, au lycée Victor Louis de Talence, en 2008."
+  },
+  {
+    "id": "alternance-actuelle",
+    "title": "Mon alternance actuelle",
+    "text": "Depuis septembre 2026, je suis développeuse d'applications en alternance chez DBF Automobiles, à Bruges. Je recueille et j'analyse les besoins des utilisateurs. Je développe, je fais évoluer et je refonds des applications web en PHP natif et en JavaScript. Je gère aussi des bases de données MySQL et PostgreSQL."
+  },
+  {
+    "id": "recherche-alternance",
+    "title": "Mon projet d'alternance M1 et M2",
+    "text": "Je recherche une alternance pour un Mastère Développement Full Stack et IA Native, en M1 puis M2. L'alternance commencerait en septembre 2027 pour 24 mois, au rythme de 3 semaines en entreprise et 1 semaine en école. Je cherche dans la région de Bordeaux, en télétravail ou en présentiel. J'ai le permis B."
+  },
+  {
+    "id": "competences-langages",
+    "title": "Mes compétences en programmation",
+    "text": "Langages de programmation : PHP, JavaScript, TypeScript, Python, Java, C#, Kotlin et Swift. Langages web : HTML et CSS. Frameworks, bibliothèques et environnements : React, Symfony et Node.js."
+  },
+  {
+    "id": "competences-donnees-methodes",
+    "title": "Bases de données, méthodes et outils",
+    "text": "J'utilise les bases de données MySQL, PostgreSQL et MongoDB, avec phpMyAdmin et DBeaver. Je conçois mes architectures en MVC et je modélise avec Merise. Je travaille avec les méthodes Agile et Scrum et je fais de la veille technologique. Mes outils sont VS Code, PHPStorm, Git, GitHub, Trello, Figma, Blender, Godot, Slack et Teams."
+  },
+  {
+    "id": "competences-ia",
+    "title": "Mes compétences en intelligence artificielle",
+    "text": "Je me forme à l'intelligence artificielle appliquée au développement. J'ai construit ce chatbot avec une architecture RAG (embeddings, base de données vectorielle, modèle de langage), et j'utilise des modèles de langage dans MindBoard et Mon Dressing. Je continue à apprendre les agents IA et l'automatisation."
+  },
+  {
+    "id": "atouts",
+    "title": "Mes atouts",
+    "text": "Mes principaux atouts sont la résolution de problèmes et l'esprit analytique, la gestion du temps et l'organisation, la capacité d'auto-apprentissage et la curiosité, ainsi que le sens de l'écoute, l'esprit d'équipe et l'adaptation."
+  },
+  {
+    "id": "projet-moovbiz",
+    "title": "Projet MoovBiz Travel",
+    "text": "MoovBiz Travel est une application web de gestion des déplacements professionnels. Les collaborateurs demandent des vols et les administrateurs les valident, avec un budget attribué et suivi par collaborateur. Je l'ai développée avec PHP 8 et Symfony 6.4, Doctrine, Twig et MySQL, avec des tests PHPUnit. Elle comprend un back-office administrateur, des notifications par e-mail et la suppression de compte conforme au RGPD. J'ai conçu les maquettes sur Figma et modélisé les données avec Merise. C'est un projet de fin d'année, de l'analyse fonctionnelle à la réalisation."
+  },
+  {
+    "id": "projet-kanbanio",
+    "title": "Projet Kanbanio",
+    "text": "Kanbanio est une application web de gestion de tâches basée sur la méthode Kanban. Je l'ai développée en PHP natif, sans framework, avec MySQL, HTML, CSS et JavaScript. Elle permet de s'inscrire, de se connecter, de réinitialiser son mot de passe par e-mail, de créer des tableaux de projets et de gérer des tâches avec trois statuts (à faire, en cours, terminé), des étiquettes et des dates d'échéance."
+  },
+  {
+    "id": "projet-helpdesk",
+    "title": "Projet Helpdesk",
+    "text": "Helpdesk est une application de gestion de tickets de support. Elle comprend une API REST en Node.js, Express, TypeScript et PostgreSQL, et une interface web en React avec Vite. L'API suit une Clean Architecture, les droits reposent sur un bitmask de permissions, et les effets de bord comme les e-mails ou l'audit passent par des événements."
+  },
+  {
+    "id": "projet-mindboard",
+    "title": "Projet MindBoard",
+    "text": "MindBoard est une extension de navigateur pour Chrome et Firefox, dédiée à la veille. Elle organise les idées et les notes grâce à des modèles de langage gratuits (Groq, Mistral, Gemini)."
+  },
+  {
+    "id": "projet-mon-dressing",
+    "title": "Projet Mon Dressing",
+    "text": "Mon Dressing est un styliste personnel gratuit basé sur l'IA. On numérise sa garde-robe à partir de photos, l'IA détecte la catégorie, les couleurs et la saison de chaque vêtement, puis l'application génère des tenues composées uniquement des vêtements que l'on possède. Il y a aussi un chat avec un styliste IA. C'est une application web pensée pour le mobile, installable comme une PWA."
+  },
+  {
+    "id": "projet-petites-trouvailles",
+    "title": "Projet Les Petites Trouvailles",
+    "text": "Les Petites Trouvailles est une boutique de mode féminine développée en React. C'est un projet 100 % front-end, sans serveur ni base de données : il utilise l'API publique DummyJSON pour les produits. Il propose un catalogue avec recherche, filtres, tri et pagination, des fiches produits, des favoris et un panier. Une démo est déployée sur Vercel."
+  },
+  {
+    "id": "projet-family-library",
+    "title": "Projet Family Library",
+    "text": "Family Library est une application web adaptée aux enfants, pour gérer sa bibliothèque personnelle : livres, lecteurs, prêts et statistiques. Je la développe en PHP 8 avec une architecture orientée objet. Elle est encore en cours de développement."
+  },
+  {
+    "id": "projets-liste",
+    "title": "Mes projets de développement (liste des projets)",
+    "text": "Voici les projets de développement que j'ai réalisés : MoovBiz Travel (gestion des déplacements professionnels, en Symfony), Kanbanio (gestion de tâches Kanban, en PHP), Helpdesk (gestion de tickets de support, avec une API Node.js et TypeScript et une interface React), MindBoard (extension de navigateur de veille avec des modèles de langage), Mon Dressing (styliste personnel basé sur l'IA), Les Petites Trouvailles (boutique de mode en React), Family Library (bibliothèque pour enfants, en PHP) et mon portfolio immersif en 3D. Le code de mes projets publics est disponible sur mon GitHub : github.com/Annabelle-m."
+  },
+  {
+    "id": "portfolio",
+    "title": "Mon portfolio",
+    "text": "Mon portfolio existe en deux versions : une version immersive en 3D et une version classique à faire défiler. La version immersive est un voyage : on part d'un hall d'aéroport, on choisit un vol sur le tableau des départs, puis on traverse en scooter des villes en 3D qui contiennent chacune une partie de mon CV. Je l'ai écrite en HTML, CSS et JavaScript, sur un petit moteur WebGL2 que j'ai codé moi-même, sans framework. Elle est disponible en français et en anglais, avec une musique et des ambiances générées par Web Audio. Elle est hébergée sur Vercel."
+  },
+  {
+    "id": "chatbot",
+    "title": "Ce chatbot",
+    "text": "Ce chatbot est un projet que j'ai construit pour apprendre le RAG, c'est-à-dire la génération de réponses à partir de documents. Il utilise Cloudflare Workers, Workers AI pour les embeddings et le modèle de langage, et Vectorize comme base de données vectorielle. Il répond aux questions sur mon parcours à partir de mon CV."
+  },
+  {
+    "id": "langues",
+    "title": "Mes langues parlées",
+    "text": "Langues parlées : je parle français et anglais."
+  },
+  {
+    "id": "sport-voyages",
+    "title": "Sport et voyages",
+    "text": "Je pratique la gymnastique depuis 12 ans, dont 5 ans en sport-études. J'ai aussi fait du volley pendant 18 ans, dont 6 ans au niveau national. J'ai passé un an en Australie avec un visa vacances-travail (PVT)."
+  },
+  {
+    "id": "contact",
+    "title": "Me contacter",
+    "text": "Vous pouvez me contacter par e-mail à annabelle.megy@gmail.com. Mon profil LinkedIn est linkedin.com/in/annabelle-megy et mon GitHub est github.com/Annabelle-m. Mon portfolio est sur annabelle-megy-portfolio.vercel.app."
+  }
+]
