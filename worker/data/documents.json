@@ -2,12 +2,12 @@
   {
     "id": "presentation",
     "title": "Qui je suis",
-    "text": "Je m'appelle Annabelle Megy. Je suis développeuse full-stack en alternance. Je me reconvertis dans le développement informatique après 15 ans d'expérience dans le tourisme. Je suis titulaire d'un titre professionnel Développeur Web et Web Mobile (niveau Bac+2) et je prépare actuellement un Bachelor (Bac+3)."
+    "text": "Je m'appelle Annabelle Megy. Je suis développeuse full-stack en alternance. Ancienne agent de voyage, je me reconvertis dans le développement informatique après 15 ans d'expérience dans le tourisme. Je suis titulaire d'un titre professionnel Développeur Web et Web Mobile (niveau Bac+2) et je prépare actuellement un Bachelor (Bac+3)."
   },
   {
     "id": "experience-tourisme",
     "title": "Mon expérience dans le tourisme",
-    "text": "J'ai travaillé 15 ans dans le tourisme, de 2010 à 2025. J'ai été chargée clientèle, agente de voyages, puis billettiste affaires. Ces postes m'ont appris la rigueur, l'autonomie, l'esprit d'équipe et la résolution de problèmes."
+    "text": "J'ai travaillé 15 ans dans le tourisme, de 2010 à 2025. J'ai été chargée clientèle, agent de voyages, puis billettiste affaires. Ces postes m'ont appris la rigueur, l'autonomie, l'esprit d'équipe et la résolution de problèmes."
   },
   {
     "id": "experience-havas",
@@ -21,8 +21,8 @@
   },
   {
     "id": "experience-agr-evasions",
-    "title": "Agente de voyages chez AGR Evasions",
-    "text": "J'ai été agente de voyages chez AGR Evasions à Langon, d'octobre 2013 à décembre 2015. J'y gérais mon activité de façon autonome. Je priorisais mes tâches et je respectais les délais des projets en fonction des besoins des clients."
+    "title": "Agent de voyages chez AGR Evasions",
+    "text": "J'ai été agent de voyages chez AGR Evasions à Langon, d'octobre 2013 à décembre 2015. J'y gérais mon activité de façon autonome. Je priorisais mes tâches et je respectais les délais des projets en fonction des besoins des clients."
   },
   {
     "id": "experience-telligo",
